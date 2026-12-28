@@ -1,0 +1,625 @@
+{
+  "games": [],
+  "game_categories": [
+    {
+      "id": "bus-world",
+      "name": "1. Bus World",
+      "group": "vehicle",
+      "query": "city bus",
+      "description": "Bus kota, pariwisata, malam, sekolah, antarkota, Indonesia, simulator, double decker & listrik"
+    },
+    {
+      "id": "beko-world",
+      "name": "2. Beko & Heavy Equipment World",
+      "group": "vehicle",
+      "query": "excavator",
+      "description": "Excavator/beko, backhoe, bulldozer, wheel loader, crane, forklift, dump truck, tambang & konstruksi"
+    },
+    {
+      "id": "motorcycle-world",
+      "name": "3. Motorcycle World",
+      "group": "vehicle",
+      "query": "motorcycle",
+      "description": "Motor sport, trail, motocross, balap, klasik, polisi, touring & simulator"
+    },
+    {
+      "id": "car-world",
+      "name": "4. Car World",
+      "group": "vehicle",
+      "query": "sports car",
+      "description": "Sport, balap, klasik, drift, off-road, polisi, Indonesia, SUV, sedan, supercar & open-world"
+    },
+    {
+      "id": "truck-world",
+      "name": "5. Truck World",
+      "group": "vehicle",
+      "query": "cargo truck",
+      "description": "Kontainer, trailer, logistik, dump truck, tambang, kayu, pemadam, derek & simulator"
+    },
+    {
+      "id": "other-vehicles",
+      "name": "6. Transportasi Lainnya",
+      "group": "vehicle",
+      "query": "train",
+      "description": "Kereta api, pesawat, helikopter, kapal, traktor, sepeda & kendaraan militer non-kekerasan"
+    },
+    {
+      "id": "nos-downhill",
+      "name": "Downhill Domination",
+      "group": "nostalgia",
+      "query": "downhill bike",
+      "description": "Incog Inc. / Sony Interactive Entertainment"
+    },
+    {
+      "id": "nos-gta-vc",
+      "name": "GTA Vice City",
+      "group": "nostalgia",
+      "query": "city driver",
+      "description": "Rockstar Games"
+    },
+    {
+      "id": "nos-gta-sa",
+      "name": "GTA San Andreas",
+      "group": "nostalgia",
+      "query": "gangster city",
+      "description": "Rockstar Games"
+    },
+    {
+      "id": "nos-gta-3",
+      "name": "GTA III",
+      "group": "nostalgia",
+      "query": "city car",
+      "description": "Rockstar Games"
+    },
+    {
+      "id": "nos-tekken",
+      "name": "Tekken",
+      "group": "nostalgia",
+      "query": "fighting",
+      "description": "Bandai Namco Entertainment"
+    },
+    {
+      "id": "nos-metal-slug",
+      "name": "Metal Slug",
+      "group": "nostalgia",
+      "query": "retro shooter",
+      "description": "SNK Corporation"
+    },
+    {
+      "id": "nos-pacman",
+      "name": "Pac-Man",
+      "group": "nostalgia",
+      "query": "maze",
+      "description": "Bandai Namco Entertainment"
+    },
+    {
+      "id": "nos-sonic",
+      "name": "Sonic",
+      "group": "nostalgia",
+      "query": "runner",
+      "description": "SEGA"
+    },
+    {
+      "id": "nos-mario",
+      "name": "Mario",
+      "group": "nostalgia",
+      "query": "platformer",
+      "description": "Nintendo"
+    },
+    {
+      "id": "nos-arcade",
+      "name": "Game Arcade Klasik",
+      "group": "nostalgia",
+      "query": "arcade",
+      "description": "Katalog HTML5 Legal"
+    },
+    {
+      "id": "nos-pc",
+      "name": "Game Komputer Jadul",
+      "group": "nostalgia",
+      "query": "classic",
+      "description": "Katalog HTML5 Legal"
+    },
+    {
+      "id": "nos-racing",
+      "name": "Game Balapan Klasik",
+      "group": "nostalgia",
+      "query": "racing",
+      "description": "Katalog HTML5 Legal"
+    },
+    {
+      "id": "nos-ps",
+      "name": "Game PlayStation Nostalgia",
+      "group": "nostalgia",
+      "query": "retro",
+      "description": "Sony & Partner Resmi"
+    },
+    {
+      "id": "car-doraemon",
+      "name": "Doraemon",
+      "group": "kartun",
+      "query": "cute adventure",
+      "description": "Fujiko Pro / Shogakukan"
+    },
+    {
+      "id": "car-spongebob",
+      "name": "SpongeBob",
+      "group": "kartun",
+      "query": "burger cooking",
+      "description": "Nickelodeon / Paramount"
+    },
+    {
+      "id": "car-ben10",
+      "name": "Ben 10",
+      "group": "kartun",
+      "query": "alien action",
+      "description": "Cartoon Network / Warner Bros."
+    },
+    {
+      "id": "car-tomjerry",
+      "name": "Tom & Jerry",
+      "group": "kartun",
+      "query": "cat chase",
+      "description": "Warner Bros."
+    },
+    {
+      "id": "car-mickey",
+      "name": "Mickey Mouse",
+      "group": "kartun",
+      "query": "kids cartoon",
+      "description": "The Walt Disney Company"
+    },
+    {
+      "id": "car-disney",
+      "name": "Disney",
+      "group": "kartun",
+      "query": "princess",
+      "description": "The Walt Disney Company"
+    },
+    {
+      "id": "car-cn",
+      "name": "Cartoon Network",
+      "group": "kartun",
+      "query": "cartoon",
+      "description": "Cartoon Network"
+    },
+    {
+      "id": "car-nick",
+      "name": "Nickelodeon",
+      "group": "kartun",
+      "query": "kids",
+      "description": "Paramount / Nickelodeon"
+    },
+    {
+      "id": "car-gumball",
+      "name": "Gumball",
+      "group": "kartun",
+      "query": "funny",
+      "description": "Cartoon Network"
+    },
+    {
+      "id": "car-scooby",
+      "name": "Scooby-Doo",
+      "group": "kartun",
+      "query": "mystery puzzle",
+      "description": "Warner Bros."
+    },
+    {
+      "id": "ani-naruto",
+      "name": "Naruto",
+      "group": "anime",
+      "query": "ninja",
+      "description": "Shueisha / Bandai Namco"
+    },
+    {
+      "id": "ani-db",
+      "name": "Dragon Ball",
+      "group": "anime",
+      "query": "stickman fighting",
+      "description": "Bird Studio / Toei / Bandai Namco"
+    },
+    {
+      "id": "ani-onepiece",
+      "name": "One Piece",
+      "group": "anime",
+      "query": "pirate adventure",
+      "description": "Eiichiro Oda / Shueisha / Toei"
+    },
+    {
+      "id": "ani-pokemon",
+      "name": "Pokémon",
+      "group": "anime",
+      "query": "monster merge",
+      "description": "The Pokémon Company / Nintendo"
+    },
+    {
+      "id": "ani-sonic",
+      "name": "Sonic",
+      "group": "anime",
+      "query": "speed runner",
+      "description": "SEGA"
+    },
+    {
+      "id": "ani-rpg",
+      "name": "Anime RPG",
+      "group": "anime",
+      "query": "rpg",
+      "description": "Katalog HTML5 Legal"
+    },
+    {
+      "id": "ani-adv",
+      "name": "Anime Adventure",
+      "group": "anime",
+      "query": "adventure",
+      "description": "Katalog HTML5 Legal"
+    },
+    {
+      "id": "ani-fight",
+      "name": "Anime Fighting",
+      "group": "anime",
+      "query": "fighting",
+      "description": "Katalog HTML5 Legal"
+    },
+    {
+      "id": "cat-arcade",
+      "name": "Arcade",
+      "group": "extra",
+      "query": "arcade"
+    },
+    {
+      "id": "cat-action",
+      "name": "Action",
+      "group": "extra",
+      "query": "action"
+    },
+    {
+      "id": "cat-adventure",
+      "name": "Adventure",
+      "group": "extra",
+      "query": "adventure"
+    },
+    {
+      "id": "cat-racing",
+      "name": "Racing",
+      "group": "extra",
+      "query": "racing"
+    },
+    {
+      "id": "cat-sports",
+      "name": "Sports",
+      "group": "extra",
+      "query": "sports"
+    },
+    {
+      "id": "cat-football",
+      "name": "Football",
+      "group": "extra",
+      "query": "football"
+    },
+    {
+      "id": "cat-multiplayer",
+      "name": "Multiplayer",
+      "group": "extra",
+      "query": "multiplayer"
+    },
+    {
+      "id": "cat-horror",
+      "name": "Horror",
+      "group": "extra",
+      "query": "horror"
+    },
+    {
+      "id": "cat-survival",
+      "name": "Survival",
+      "group": "extra",
+      "query": "survival"
+    },
+    {
+      "id": "cat-simulation",
+      "name": "Simulation",
+      "group": "extra",
+      "query": "simulator"
+    },
+    {
+      "id": "cat-puzzle",
+      "name": "Puzzle",
+      "group": "extra",
+      "query": "puzzle"
+    },
+    {
+      "id": "cat-strategy",
+      "name": "Strategy",
+      "group": "extra",
+      "query": "strategy"
+    },
+    {
+      "id": "cat-educational",
+      "name": "Educational",
+      "group": "extra",
+      "query": "educational"
+    },
+    {
+      "id": "cat-kids",
+      "name": "Kids",
+      "group": "extra",
+      "query": "kids"
+    },
+    {
+      "id": "cat-shooting",
+      "name": "Shooting",
+      "group": "extra",
+      "query": "shooting"
+    },
+    {
+      "id": "cat-indie",
+      "name": "Indie",
+      "group": "extra",
+      "query": "indie"
+    },
+    {
+      "id": "cat-openworld",
+      "name": "Open World",
+      "group": "extra",
+      "query": "open world"
+    },
+    {
+      "id": "cat-building",
+      "name": "Building",
+      "group": "extra",
+      "query": "craft build"
+    },
+    {
+      "id": "cat-farming",
+      "name": "Farming",
+      "group": "extra",
+      "query": "farm"
+    }
+  ],
+  "game_sources": [
+    {
+      "id": "gamemonetize",
+      "name": "GameMonetize",
+      "url": "https://rss.gamemonetize.com/rssfeed.php?format=json&category=All&type=html5&popularity=newest&company=All&amount=100&page=1",
+      "category": "HTML5 Embed Aktif (5.000+)",
+      "mode": "iframe_embed",
+      "embedAllowed": true,
+      "hasApiOrRss": true,
+      "apiNote": "RSS JSON resmi aktif — dimuat bertahap lewat cache server /api/games.",
+      "licenseNote": "Distribusi HTML5 resmi untuk publisher terdaftar.",
+      "accentColor": "#10b981",
+      "shortCode": "GM",
+      "status": "online",
+      "isDefault": true,
+      "httpStatus": 200,
+      "lastCheckedAt": "2026-12-27T09:56:04.497Z"
+    },
+    {
+      "id": "poki",
+      "name": "Poki",
+      "url": "https://poki.com/",
+      "category": "Katalog Web & Mobile",
+      "mode": "external_catalog",
+      "embedAllowed": false,
+      "hasApiOrRss": false,
+      "apiNote": "Tidak menyediakan iframe bebas — dibuka ke situs resmi HTTPS.",
+      "licenseNote": "Hak cipta & distribusi milik Poki dan pengembang resmi.",
+      "accentColor": "#06b6d4",
+      "shortCode": "PK",
+      "status": "online",
+      "isDefault": true,
+      "httpStatus": 200,
+      "lastCheckedAt": "2026-12-27T09:56:04.920Z"
+    },
+    {
+      "id": "crazygames",
+      "name": "CrazyGames",
+      "url": "https://www.crazygames.com/",
+      "category": "Katalog Action, 3D & IO",
+      "mode": "external_catalog",
+      "embedAllowed": false,
+      "hasApiOrRss": false,
+      "apiNote": "Tidak mengizinkan iframe bebas — gunakan tautan katalog resmi.",
+      "licenseNote": "Seluruh game terikat lisensi resmi CrazyGames.",
+      "accentColor": "#8b5cf6",
+      "shortCode": "CG",
+      "status": "online",
+      "isDefault": true,
+      "httpStatus": 200,
+      "lastCheckedAt": "2026-12-27T09:56:04.976Z"
+    },
+    {
+      "id": "y8",
+      "name": "Y8",
+      "url": "https://www.y8.com/",
+      "category": "Katalog Klasik & HTML5",
+      "mode": "external_catalog",
+      "embedAllowed": false,
+      "hasApiOrRss": false,
+      "apiNote": "Tautan katalog eksternal HTTPS resmi.",
+      "licenseNote": "Distribusi mengikuti ketentuan resmi Y8 Network.",
+      "accentColor": "#ef4444",
+      "shortCode": "Y8",
+      "status": "offline",
+      "isDefault": true,
+      "httpStatus": null,
+      "lastCheckedAt": "2026-12-27T09:56:05.023Z"
+    },
+    {
+      "id": "gamedistribution",
+      "name": "GameDistribution",
+      "url": "https://gamedistribution.com/",
+      "category": "Portal Partner HTML5 SDK",
+      "mode": "sdk_embed_ready",
+      "embedAllowed": false,
+      "hasApiOrRss": true,
+      "apiNote": "Menyediakan SDK/API khusus partner terdaftar (butuh registrasi akun publisher).",
+      "licenseNote": "Embed aktif hanya setelah persetujuan partner GameDistribution.",
+      "accentColor": "#f59e0b",
+      "shortCode": "GD",
+      "status": "online",
+      "isDefault": true,
+      "httpStatus": 200,
+      "lastCheckedAt": "2026-12-27T09:56:11.027Z"
+    },
+    {
+      "id": "itchio",
+      "name": "itch.io",
+      "url": "https://itch.io/games",
+      "category": "Game Indie & Kreatif",
+      "mode": "external_catalog",
+      "embedAllowed": false,
+      "hasApiOrRss": true,
+      "apiNote": "Katalog terbuka kreator indie — masing-masing game punya aturan embed sendiri.",
+      "licenseNote": "Lisensi dimiliki masing-masing kreator indie di itch.io.",
+      "accentColor": "#fa5c5c",
+      "shortCode": "IT",
+      "status": "terbatas",
+      "isDefault": true,
+      "httpStatus": 403,
+      "lastCheckedAt": "2026-12-27T09:56:12.320Z"
+    },
+    {
+      "id": "wasmarcade",
+      "name": "WASM Arcade",
+      "url": "https://wasmarcade.org/",
+      "category": "Arcade WebAssembly",
+      "mode": "external_catalog",
+      "embedAllowed": false,
+      "hasApiOrRss": false,
+      "apiNote": "Tautan katalog eksternal HTTPS ke situs resmi.",
+      "licenseNote": "Pastikan hanya memainkan judul berlisensi legal di situs tujuan.",
+      "accentColor": "#14b8a6",
+      "shortCode": "WA",
+      "status": "online",
+      "isDefault": true,
+      "httpStatus": 200,
+      "lastCheckedAt": "2026-12-27T09:56:12.401Z"
+    },
+    {
+      "id": "gamesmv",
+      "name": "GamesMV",
+      "url": "https://www.gamesmv.com/best-games.htm",
+      "category": "Direktori Game Terbaik",
+      "mode": "external_catalog",
+      "embedAllowed": false,
+      "hasApiOrRss": false,
+      "apiNote": "Direktori eksternal HTTPS (bukan iframe langsung).",
+      "licenseNote": "Menghormati ketentuan situs sumber asli.",
+      "accentColor": "#22c55e",
+      "shortCode": "MV",
+      "status": "online",
+      "isDefault": true,
+      "httpStatus": 200,
+      "lastCheckedAt": "2026-12-27T09:56:12.581Z"
+    }
+  ],
+  "game_licenses": [
+    {
+      "id": "resmi_embed",
+      "label": "Embed Resmi",
+      "description": "Diizinkan untuk dimainkan langsung via iframe resmi di dalam GENVAR WORD.",
+      "allowsIframe": true,
+      "allowsExternalLink": true
+    },
+    {
+      "id": "tautan_resmi",
+      "label": "Tautan Resmi",
+      "description": "Katalog resmi pihak ketiga. Dibuka aman ke situs HTTPS resmi tanpa iframe palsu.",
+      "allowsIframe": false,
+      "allowsExternalLink": true
+    },
+    {
+      "id": "info_resmi_non_rom",
+      "label": "Info Resmi (Non-ROM)",
+      "description": "Informasi game berlisensi resmi tanpa file ROM atau unduhan bajakan.",
+      "allowsIframe": false,
+      "allowsExternalLink": true
+    },
+    {
+      "id": "menunggu_izin",
+      "label": "Menunggu Izin",
+      "description": "Menunggu persetujuan SDK/API resmi publisher sebelum iframe dapat diaktifkan.",
+      "allowsIframe": false,
+      "allowsExternalLink": true
+    }
+  ],
+  "game_favorites": {},
+  "game_history": {},
+  "game_reports": [],
+  "game_link_checks": [
+    {
+      "id": "chk-6c02eb26",
+      "targetType": "source",
+      "targetId": "gamesmv",
+      "url": "https://www.gamesmv.com/best-games.htm",
+      "status": "online",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T09:56:12.581Z"
+    },
+    {
+      "id": "chk-dd3618a1",
+      "targetType": "source",
+      "targetId": "wasmarcade",
+      "url": "https://wasmarcade.org/",
+      "status": "online",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T09:56:12.401Z"
+    },
+    {
+      "id": "chk-49cb240c",
+      "targetType": "source",
+      "targetId": "itchio",
+      "url": "https://itch.io/games",
+      "status": "terbatas",
+      "httpStatus": 403,
+      "checkedAt": "2026-12-27T09:56:12.320Z",
+      "error": "Situs membatasi pengecekan otomatis (HTTP 403), tetap dapat dicoba di browser."
+    },
+    {
+      "id": "chk-fe981575",
+      "targetType": "source",
+      "targetId": "gamedistribution",
+      "url": "https://gamedistribution.com/",
+      "status": "online",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T09:56:11.027Z"
+    },
+    {
+      "id": "chk-b925f671",
+      "targetType": "source",
+      "targetId": "y8",
+      "url": "https://www.y8.com/",
+      "status": "offline",
+      "httpStatus": null,
+      "checkedAt": "2026-12-27T09:56:05.023Z",
+      "error": "Waktu koneksi habis (timeout 6 detik)."
+    },
+    {
+      "id": "chk-34e10eb2",
+      "targetType": "source",
+      "targetId": "crazygames",
+      "url": "https://www.crazygames.com/",
+      "status": "online",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T09:56:04.976Z"
+    },
+    {
+      "id": "chk-77d81cfa",
+      "targetType": "source",
+      "targetId": "poki",
+      "url": "https://poki.com/",
+      "status": "online",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T09:56:04.920Z"
+    },
+    {
+      "id": "chk-4c969f90",
+      "targetType": "source",
+      "targetId": "gamemonetize",
+      "url": "https://rss.gamemonetize.com/rssfeed.php?format=json&category=All&type=html5&popularity=newest&company=All&amount=100&page=1",
+      "status": "online",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T09:56:04.497Z"
+    }
+  ]
+}

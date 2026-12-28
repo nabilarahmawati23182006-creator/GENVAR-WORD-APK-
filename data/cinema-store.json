@@ -1,0 +1,25 @@
+{
+  "adminItems": [],
+  "comments": {},
+  "users": {
+    "@kreator.genvar": {
+      "favorites": [],
+      "likedIds": [],
+      "history": [
+        {
+          "itemId": "ia-Popeye_forPresident",
+          "watchedAt": "2026-12-27T11:30:21.661Z"
+        }
+      ],
+      "watchedEpisodes": {},
+      "progress": {
+        "ia-Popeye_forPresident": {
+          "itemId": "ia-Popeye_forPresident",
+          "positionSec": 19,
+          "durationSec": 370,
+          "updatedAt": "2026-12-27T11:30:21.661Z"
+        }
+      }
+    }
+  }
+}

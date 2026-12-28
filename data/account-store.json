@@ -1,0 +1,513 @@
+{
+  "accounts": {
+    "@smoke.verify99": {
+      "handle": "@smoke.verify99",
+      "name": "SmokeTest",
+      "bio": "Founder & Creator PT GENVAR WORD — Inovasi Tanpa Batas.",
+      "location": "Indonesia",
+      "extras": {
+        "experience": "Pendiri & Kreator Digital di PT GENVAR WORD (2024–sekarang)",
+        "professionalInfo": "Teknologi Sosial, Media Kreatif & UMKM Nusantara",
+        "socialLinks": [
+          {
+            "label": "Linktree Resmi",
+            "url": "https://linktr.ee/genvarword"
+          },
+          {
+            "label": "Portal GENVAR WORD",
+            "url": "https://genvarword.id"
+          }
+        ],
+        "fundraisingTitle": "",
+        "email": "",
+        "phone": ""
+      },
+      "settings": {
+        "language": "su",
+        "contentLanguage": "id",
+        "autoTranslate": true,
+        "subtitleLanguage": "id",
+        "audioLanguage": "id",
+        "notificationLanguage": "id",
+        "privateAccount": false,
+        "showActivityStatus": true,
+        "lastSeenVisibility": "Semua orang",
+        "whoCanContact": "Semua orang",
+        "taggingAudience": "Semua orang",
+        "mentionAudience": "Semua orang",
+        "commentAudience": "Semua Masyarakat",
+        "dmAudience": "Semua orang",
+        "allowContentReuse": true,
+        "shareProfileOnLink": true,
+        "allowDownloads": true,
+        "followingListVisibility": "Semua orang",
+        "likedVideosVisibility": "Hanya Anda",
+        "profileViewersEnabled": false,
+        "themePreference": "dark",
+        "fontScale": "besar",
+        "highContrast": false,
+        "reducedMotion": false,
+        "keyboardHints": true,
+        "iconDescriptions": true,
+        "autoplayEnabled": true,
+        "adPersonalization": false,
+        "musicAutoSync": true,
+        "inboxNotifications": true,
+        "dailyScreenTimeMin": 60,
+        "familyPairingEnabled": false,
+        "contactSyncEnabled": false,
+        "locationPermission": "saat_dipakai",
+        "locationPrivacyPrecise": false,
+        "dataSaver": true,
+        "liteMode": false,
+        "wallpaperId": "emerald-glow",
+        "offlineCacheMb": 0,
+        "emailNotifications": true,
+        "twoFactorEnabled": true
+      },
+      "wallet": {
+        "availableBalance": 50000,
+        "heldBalance": 0,
+        "hasPin": true,
+        "kycStatus": "belum_verifikasi",
+        "dailyLimit": 5000000,
+        "savedBanks": [
+          {
+            "id": "bank-1798340923408",
+            "bankId": "bca",
+            "bankName": "BCA",
+            "accountName": "Smoke User",
+            "maskedNumber": "••••••7890",
+            "isPrimary": true,
+            "addedAt": 1798340923408
+          }
+        ],
+        "transactions": [
+          {
+            "id": "tx-1798340923320-eixg",
+            "idempotencyKey": "smoke-topup-1",
+            "kind": "topup",
+            "title": "Top Up Saldo Uji Sistem",
+            "counterparty": "Simulasi",
+            "methodLabel": "Simulasi",
+            "amount": 50000,
+            "status": "simulasi",
+            "note": "Pencatatan internal uji sistem — gateway bank/QRIS resmi Belum Terhubung.",
+            "createdAt": 1798340923320
+          }
+        ],
+        "pinSalt": "456820bd1cee487382c9cbd80e0bb9ab",
+        "pinHash": "883f89d27c41b2c3362580aa409e9d374a4c00c17fd07052de154d9aaaf7ee50"
+      },
+      "activities": [
+        {
+          "id": "act-1798340923408-r667",
+          "category": "transaksi",
+          "title": "Rekening tujuan ditambahkan",
+          "detail": "BCA (••••••7890) disimpan.",
+          "timestamp": 1798340923408,
+          "read": false
+        },
+        {
+          "id": "act-1798340923337-gw0g",
+          "category": "transaksi",
+          "title": "Top Up Saldo Uji Sistem",
+          "detail": "Rp 50.000 · Simulasi (simulasi).",
+          "timestamp": 1798340923338,
+          "read": false
+        },
+        {
+          "id": "act-1798340923183-sscf",
+          "category": "keamanan",
+          "title": "PIN transaksi diatur",
+          "detail": "PIN Dompet GENVAR WORD di-hash aman di server.",
+          "timestamp": 1798340923183,
+          "read": false
+        },
+        {
+          "id": "act-1798340923048-1",
+          "category": "akun",
+          "title": "Akun GENVAR WORD aktif",
+          "detail": "Profil, pengaturan privasi, bahasa global, dan pusat aktivitas siap digunakan.",
+          "timestamp": 1798338223048,
+          "read": false
+        },
+        {
+          "id": "act-1798340923048-2",
+          "category": "keamanan",
+          "title": "Status gateway pembayaran",
+          "detail": "Dompet GENVAR WORD siap mencatat transaksi uji. Gateway bank/QRIS resmi berstatus Belum Terhubung.",
+          "timestamp": 1798339723048,
+          "read": false
+        },
+        {
+          "id": "act-1798340923048-3",
+          "category": "login",
+          "title": "Sesi aktif terdeteksi",
+          "detail": "Anda masuk ke perangkat ini melalui Gerbang Ekosistem GENVAR WORD.",
+          "timestamp": 1798340623048,
+          "read": true
+        }
+      ],
+      "highlights": [
+        {
+          "id": "sorotan",
+          "label": "Sorotan",
+          "color": "#10b981",
+          "description": "Sorotan resmi PT GENVAR WORD 2026.",
+          "createdAt": 1798340923048
+        },
+        {
+          "id": "prestasi",
+          "label": "Prestasi",
+          "color": "#f59e0b",
+          "description": "Pencapaian & penghargaan kreator Nusantara.",
+          "createdAt": 1798340923048
+        },
+        {
+          "id": "youtube",
+          "label": "YouTube",
+          "color": "#f43f5e",
+          "description": "Kanal video resmi GENVAR WORD.",
+          "createdAt": 1798340923048
+        },
+        {
+          "id": "shop",
+          "label": "Shop",
+          "color": "#14b8a6",
+          "description": "Katalog resmi GENVARMART & UMKM.",
+          "createdAt": 1798340923048
+        },
+        {
+          "id": "giveaway",
+          "label": "Giveaway",
+          "color": "#38bdf8",
+          "description": "Program apresiasi komunitas & koin kreator.",
+          "createdAt": 1798340923048
+        },
+        {
+          "id": "hl-1798340923095",
+          "label": "Karya Uji",
+          "description": "Deskripsi uji",
+          "color": "#10b981",
+          "createdAt": 1798340923095
+        }
+      ],
+      "offlineVideos": [],
+      "sessions": [
+        {
+          "id": "sess-1798340923048",
+          "device": "Perangkat Ini (Browser Aktif)",
+          "location": "Indonesia",
+          "lastActive": 1798340923048,
+          "current": true
+        }
+      ],
+      "blockedUsers": [],
+      "closeFriends": [],
+      "deactivated": false
+    },
+    "@smoke.dup99": {
+      "handle": "@smoke.dup99",
+      "name": "DupTarget",
+      "bio": "Founder & Creator PT GENVAR WORD — Inovasi Tanpa Batas.",
+      "location": "Indonesia",
+      "extras": {
+        "experience": "Pendiri & Kreator Digital di PT GENVAR WORD (2024–sekarang)",
+        "professionalInfo": "Teknologi Sosial, Media Kreatif & UMKM Nusantara",
+        "socialLinks": [
+          {
+            "label": "Linktree Resmi",
+            "url": "https://linktr.ee/genvarword"
+          },
+          {
+            "label": "Portal GENVAR WORD",
+            "url": "https://genvarword.id"
+          }
+        ],
+        "fundraisingTitle": "",
+        "email": "",
+        "phone": ""
+      },
+      "settings": {
+        "language": "id",
+        "contentLanguage": "id",
+        "autoTranslate": true,
+        "subtitleLanguage": "id",
+        "audioLanguage": "id",
+        "notificationLanguage": "id",
+        "privateAccount": false,
+        "showActivityStatus": true,
+        "lastSeenVisibility": "Semua orang",
+        "whoCanContact": "Semua orang",
+        "taggingAudience": "Semua orang",
+        "mentionAudience": "Semua orang",
+        "commentAudience": "Semua Masyarakat",
+        "dmAudience": "Semua orang",
+        "allowContentReuse": true,
+        "shareProfileOnLink": true,
+        "allowDownloads": true,
+        "followingListVisibility": "Semua orang",
+        "likedVideosVisibility": "Hanya Anda",
+        "profileViewersEnabled": false,
+        "themePreference": "dark",
+        "fontScale": "normal",
+        "highContrast": false,
+        "reducedMotion": false,
+        "keyboardHints": true,
+        "iconDescriptions": true,
+        "autoplayEnabled": true,
+        "adPersonalization": false,
+        "musicAutoSync": true,
+        "inboxNotifications": true,
+        "dailyScreenTimeMin": 60,
+        "familyPairingEnabled": false,
+        "contactSyncEnabled": false,
+        "locationPermission": "saat_dipakai",
+        "locationPrivacyPrecise": false,
+        "dataSaver": true,
+        "liteMode": false,
+        "wallpaperId": "emerald-glow",
+        "offlineCacheMb": 0,
+        "emailNotifications": true,
+        "twoFactorEnabled": false
+      },
+      "wallet": {
+        "availableBalance": 0,
+        "heldBalance": 0,
+        "hasPin": false,
+        "kycStatus": "belum_verifikasi",
+        "dailyLimit": 5000000,
+        "savedBanks": [],
+        "transactions": []
+      },
+      "activities": [
+        {
+          "id": "act-1798340923066-1",
+          "category": "akun",
+          "title": "Akun GENVAR WORD aktif",
+          "detail": "Profil, pengaturan privasi, bahasa global, dan pusat aktivitas siap digunakan.",
+          "timestamp": 1798338223066,
+          "read": false
+        },
+        {
+          "id": "act-1798340923066-2",
+          "category": "keamanan",
+          "title": "Status gateway pembayaran",
+          "detail": "Dompet GENVAR WORD siap mencatat transaksi uji. Gateway bank/QRIS resmi berstatus Belum Terhubung.",
+          "timestamp": 1798339723066,
+          "read": false
+        },
+        {
+          "id": "act-1798340923066-3",
+          "category": "login",
+          "title": "Sesi aktif terdeteksi",
+          "detail": "Anda masuk ke perangkat ini melalui Gerbang Ekosistem GENVAR WORD.",
+          "timestamp": 1798340623066,
+          "read": true
+        }
+      ],
+      "highlights": [
+        {
+          "id": "sorotan",
+          "label": "Sorotan",
+          "color": "#10b981",
+          "description": "Sorotan resmi PT GENVAR WORD 2026.",
+          "createdAt": 1798340923066
+        },
+        {
+          "id": "prestasi",
+          "label": "Prestasi",
+          "color": "#f59e0b",
+          "description": "Pencapaian & penghargaan kreator Nusantara.",
+          "createdAt": 1798340923066
+        },
+        {
+          "id": "youtube",
+          "label": "YouTube",
+          "color": "#f43f5e",
+          "description": "Kanal video resmi GENVAR WORD.",
+          "createdAt": 1798340923066
+        },
+        {
+          "id": "shop",
+          "label": "Shop",
+          "color": "#14b8a6",
+          "description": "Katalog resmi GENVARMART & UMKM.",
+          "createdAt": 1798340923066
+        },
+        {
+          "id": "giveaway",
+          "label": "Giveaway",
+          "color": "#38bdf8",
+          "description": "Program apresiasi komunitas & koin kreator.",
+          "createdAt": 1798340923066
+        }
+      ],
+      "offlineVideos": [],
+      "sessions": [
+        {
+          "id": "sess-1798340923066",
+          "device": "Perangkat Ini (Browser Aktif)",
+          "location": "Indonesia",
+          "lastActive": 1798340923066,
+          "current": true
+        }
+      ],
+      "blockedUsers": [],
+      "closeFriends": [],
+      "deactivated": false
+    },
+    "@kreator.genvar": {
+      "handle": "@kreator.genvar",
+      "name": "Kreator Nusantara",
+      "bio": "Founder & Creator PT GENVAR WORD — Inovasi Tanpa Batas.",
+      "location": "Indonesia",
+      "extras": {
+        "experience": "Pendiri & Kreator Digital di PT GENVAR WORD (2024–sekarang)",
+        "professionalInfo": "Teknologi Sosial, Media Kreatif & UMKM Nusantara",
+        "socialLinks": [
+          {
+            "label": "Linktree Resmi",
+            "url": "https://linktr.ee/genvarword"
+          },
+          {
+            "label": "Portal GENVAR WORD",
+            "url": "https://genvarword.id"
+          }
+        ],
+        "fundraisingTitle": "",
+        "email": "",
+        "phone": ""
+      },
+      "settings": {
+        "language": "id",
+        "contentLanguage": "id",
+        "autoTranslate": true,
+        "subtitleLanguage": "id",
+        "audioLanguage": "id",
+        "notificationLanguage": "id",
+        "privateAccount": false,
+        "showActivityStatus": true,
+        "lastSeenVisibility": "Semua orang",
+        "whoCanContact": "Semua orang",
+        "taggingAudience": "Semua orang",
+        "mentionAudience": "Semua orang",
+        "commentAudience": "Semua Masyarakat",
+        "dmAudience": "Semua orang",
+        "allowContentReuse": true,
+        "shareProfileOnLink": true,
+        "allowDownloads": true,
+        "followingListVisibility": "Semua orang",
+        "likedVideosVisibility": "Hanya Anda",
+        "profileViewersEnabled": false,
+        "themePreference": "dark",
+        "fontScale": "normal",
+        "highContrast": false,
+        "reducedMotion": false,
+        "keyboardHints": true,
+        "iconDescriptions": true,
+        "autoplayEnabled": true,
+        "adPersonalization": false,
+        "musicAutoSync": true,
+        "inboxNotifications": true,
+        "dailyScreenTimeMin": 60,
+        "familyPairingEnabled": false,
+        "contactSyncEnabled": false,
+        "locationPermission": "saat_dipakai",
+        "locationPrivacyPrecise": false,
+        "dataSaver": true,
+        "liteMode": false,
+        "wallpaperId": "emerald-glow",
+        "offlineCacheMb": 0,
+        "emailNotifications": true,
+        "twoFactorEnabled": false
+      },
+      "wallet": {
+        "availableBalance": 0,
+        "heldBalance": 0,
+        "hasPin": false,
+        "kycStatus": "belum_verifikasi",
+        "dailyLimit": 5000000,
+        "savedBanks": [],
+        "transactions": []
+      },
+      "activities": [
+        {
+          "id": "act-1798340991236-1",
+          "category": "akun",
+          "title": "Akun GENVAR WORD aktif",
+          "detail": "Profil, pengaturan privasi, bahasa global, dan pusat aktivitas siap digunakan.",
+          "timestamp": 1798338291236,
+          "read": false
+        },
+        {
+          "id": "act-1798340991236-2",
+          "category": "keamanan",
+          "title": "Status gateway pembayaran",
+          "detail": "Dompet GENVAR WORD siap mencatat transaksi uji. Gateway bank/QRIS resmi berstatus Belum Terhubung.",
+          "timestamp": 1798339791236,
+          "read": false
+        },
+        {
+          "id": "act-1798340991236-3",
+          "category": "login",
+          "title": "Sesi aktif terdeteksi",
+          "detail": "Anda masuk ke perangkat ini melalui Gerbang Ekosistem GENVAR WORD.",
+          "timestamp": 1798340691236,
+          "read": true
+        }
+      ],
+      "highlights": [
+        {
+          "id": "sorotan",
+          "label": "Sorotan",
+          "color": "#10b981",
+          "description": "Sorotan resmi PT GENVAR WORD 2026.",
+          "createdAt": 1798340991236
+        },
+        {
+          "id": "prestasi",
+          "label": "Prestasi",
+          "color": "#f59e0b",
+          "description": "Pencapaian & penghargaan kreator Nusantara.",
+          "createdAt": 1798340991236
+        },
+        {
+          "id": "youtube",
+          "label": "YouTube",
+          "color": "#f43f5e",
+          "description": "Kanal video resmi GENVAR WORD.",
+          "createdAt": 1798340991236
+        },
+        {
+          "id": "shop",
+          "label": "Shop",
+          "color": "#14b8a6",
+          "description": "Katalog resmi GENVARMART & UMKM.",
+          "createdAt": 1798340991236
+        },
+        {
+          "id": "giveaway",
+          "label": "Giveaway",
+          "color": "#38bdf8",
+          "description": "Program apresiasi komunitas & koin kreator.",
+          "createdAt": 1798340991236
+        }
+      ],
+      "offlineVideos": [],
+      "sessions": [
+        {
+          "id": "sess-1798340991236",
+          "device": "Perangkat Ini (Browser Aktif)",
+          "location": "Indonesia",
+          "lastActive": 1798340991236,
+          "current": true
+        }
+      ],
+      "blockedUsers": [],
+      "closeFriends": [],
+      "deactivated": false
+    }
+  }
+}

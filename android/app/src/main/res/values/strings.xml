@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GENVAR WORD</string>
+    <string name="title_activity_main">GENVAR WORD</string>
+    <string name="package_name">com.aistudio.genvarworld.vqyphb</string>
+    <string name="custom_url_scheme">com.aistudio.genvarworld.vqyphb</string>
+</resources>

@@ -1,0 +1,147 @@
+MASTER PROMPT LEGEND — GENMART PUSAT PENJUAL ULTIMATE (LENGKAP BAGIAN 1–3)
+
+5.000 MODUL & FITUR | UNIVERSAL MARKETPLACE | SELLER CENTER | SMART ORDER | 3D LIVE DELIVERY TRACKING
+
+PERINTAH UTAMA:
+Bangun dan sempurnakan modul GENMART – PUSAT PENJUAL & MARKETPLACE UNIVERSAL di dalam ekosistem GENVAR WORD (PT GENVAR WORLD) menjadi pusat perdagangan digital profesional berskala internasional. Gunakan seluruh gambar referensi yang telah diunggah (30 layar pengalaman belanja & penjual) sebagai acuan alur dan struktur pengalaman pengguna.
+
+Jangan hanya membuat desain. Bangun sistem yang benar-benar berfungsi, saling terhubung, responsif, aman, mudah dipakai, dan siap dikembangkan menjadi marketplace besar.
+
+Pertahankan identitas GENVAR WORD dan GENMART. Gunakan desain modern Emerald Green (#047857 / #10B981), Putih (#FFFFFF), aksen biru dan warna status yang konsisten. Jangan menyalin logo, merek, atau aset milik Shopee. Ambil inspirasi dari alur penggunaan marketplace pada gambar.
+
+ATURAN PENTING:
+1. Jangan menghapus atau merusak modul GENVAR WORD lainnya.
+2. Fokus hanya pada GENMART dan modul pendukung yang memang diperlukan.
+3. Pertahankan fitur yang sudah berjalan.
+4. Semua tombol harus memiliki fungsi nyata.
+5. Semua halaman harus memiliki isi, bukan halaman kosong.
+6. Jangan membuat statistik, saldo, transaksi, ulasan, atau pelacakan palsu.
+7. Fitur yang belum terhubung harus memiliki status integrasi yang transparan ("Belum Terhubung" jika belum tersambung layanan eksternal).
+8. Jangan mengklaim pembayaran, GPS, peta, atau pengiriman berjalan nyata sebelum integrasinya berhasil diuji.
+
+========================================================================
+BAGIAN 1 — PUSAT PENJUAL GENMART & 5.000 MODUL
+========================================================================
+
+1. DASHBOARD UTAMA PUSAT PENJUAL
+Buat dashboard otomatis dengan:
+- Foto profil dan identitas toko, Nama toko dan ID penjual.
+- Status toko: Aktif, Libur, Ditangguhkan.
+- Status verifikasi penjual & Lencana Verified Seller.
+- Trust Score berdasarkan data transaksi yang valid.
+- Persentase balasan chat, Persentase ketepatan pengiriman, Rating dan ulasan asli.
+- Total penjualan, Jumlah produk aktif, Produk habis, Produk dalam pemeriksaan.
+- Pesanan baru, Pesanan harus diproses, Pesanan dikemas, Pesanan dikirim, Pesanan selesai, Pesanan dibatalkan, Pesanan bermasalah.
+- Estimasi omzet, Pendapatan bersih, Saldo tersedia, Saldo tertahan, Dana yang sedang diproses.
+- Grafik penjualan 7 hari, 30 hari, 90 hari, dan tahunan + Perbandingan penjualan antarperiode.
+- Produk terlaris, Kategori paling diminati, Pelanggan baru, Pelanggan berulang, Tingkat konversi, Statistik kunjungan toko, keranjang, checkout, dan transaksi berhasil.
+Semua angka wajib berasal dari database dan perhitungan transaksi sebenarnya. Jika belum ada transaksi, tampilkan Rp0 dan kondisi toko masih baru.
+
+Navigasi dashboard:
+Ringkasan | Produk | Tambah Produk | Inventaris | Pesanan | Pengiriman | Pelanggan | Chat | Promosi | Voucher | Iklan | Keuangan | Penarikan Saldo | Analitik | Ulasan | Pusat Bantuan | Pengaturan Toko | Pengaturan Akun | Keamanan | Pusat Notifikasi.
+
+Tombol utama aktif:
++ Tambah Produk | Kelola Produk | Kelola Pesanan | Buka Toko | Lihat Pelanggan | Lihat Laporan | Tarik Saldo | Kelola Promosi | Pengaturan Toko.
+Tombol Tarik Saldo membuka proses penarikan dana dengan validasi rekening, nominal, batas penarikan, konfirmasi, dan riwayat transaksi.
+
+2. REGISTRY 5.000 MODUL DAN FITUR TERSTRUKTUR
+Bangun registry 5.000 kapabilitas GENMART menggunakan arsitektur:
+100 DOMAIN UTAMA × 50 KAPABILITAS PER DOMAIN = 5.000 KAPABILITAS.
+Setiap kapabilitas memiliki: ID unik, Nama fitur, Deskripsi, Kategori, Halaman tujuan, Fungsi dan aksi, Hak akses, Validasi, Data yang digunakan, Status pengembangan, Status integrasi, Riwayat perubahan, Pengujian, dan Dokumentasi.
+
+100 Domain Utama:
+1. Dashboard Penjual | 2. Profil Penjual | 3. Manajemen Identitas Toko | 4. Verifikasi Penjual | 5. Manajemen Produk | 6. Kategori Produk | 7. Variasi Produk | 8. Foto Produk | 9. Video Produk | 10. Deskripsi Produk | 11. Harga Produk | 12. Diskon Produk | 13. Stok Produk | 14. Gudang | 15. Inventaris | 16. Barcode dan SKU | 17. Impor Produk | 18. Ekspor Produk | 19. Pesanan Baru | 20. Pemrosesan Pesanan | 21. Detail Pesanan | 22. Pembatalan Pesanan | 23. Pengembalian Barang | 24. Pengembalian Dana | 25. Komplain Transaksi | 26. Pengemasan | 27. Label Pengiriman | 28. Resi Pengiriman | 29. Kurir | 30. Pengiriman Reguler | 31. Pengiriman Ekspres | 32. Pengiriman Instan | 33. Pengiriman Kargo | 34. Pengambilan Sendiri | 35. Pelacakan GPS | 36. Peta Pengiriman 3D | 37. Manajemen Armada | 38. Manajemen Driver | 39. Alamat Pengiriman | 40. Manajemen Pelanggan | 41. CRM | 42. Chat Penjual | 43. Chat Otomatis | 44. Notifikasi | 45. Ulasan Pelanggan | 46. Moderasi Ulasan | 47. Voucher | 48. Promosi | 49. Kampanye Diskon | 50. Flash Sale | 51. Paket Bundling | 52. Program Loyalitas | 53. Affiliate | 54. Live Shopping | 55. Iklan Produk | 56. Analitik Penjualan | 57. Analitik Pengunjung | 58. Analitik Pelanggan | 59. Laporan Keuangan | 60. Saldo Penjual | 61. Penarikan Dana | 62. Rekening Bank | 63. Pembayaran Digital | 64. Pajak dan Faktur | 65. Rekonsiliasi | 66. Langganan Layanan | 67. Pusat Edukasi Penjual | 68. Pusat Bantuan | 69. Tiket Dukungan | 70. Keamanan Akun | 71. Autentikasi | 72. Hak Akses | 73. Manajemen Karyawan | 74. Cabang Toko | 75. Multi-Gudang | 76. Multi-Toko | 77. Toko Internasional | 78. Multi-Bahasa | 79. Multi-Mata Uang | 80. Pengaturan Toko | 81. Pengaturan Pesanan | 82. Pengaturan Chat | 83. Pengaturan Privasi | 84. Pengaturan Notifikasi | 85. Pengaturan Pengiriman | 86. Pengaturan Pembayaran | 87. Pengaturan Pajak | 88. Pengaturan Tampilan | 89. Otomatisasi Bisnis | 90. AI Seller Assistant | 91. AI Rekomendasi Harga | 92. AI Analisis Produk | 93. AI Prediksi Stok | 94. AI Layanan Pelanggan | 95. Pencegahan Penipuan | 96. Audit Aktivitas | 97. Admin Control Center | 98. Integrasi API | 99. Database dan Backup | 100. Sistem Kualitas dan Pengujian.
+
+Buat pencarian global, filter kategori, filter status, favorit, pagination, dan halaman detail setiap kapabilitas.
+
+3. TAMBAH PRODUK DARI NOL SAMPAI TERBIT (30 LANGKAH)
+1. Pilih kategori -> 2. Nama produk -> 3. Foto utama -> 4. Galeri foto -> 5. Upload video -> 6. Deskripsi -> 7. Merek -> 8. Kondisi barang -> 9. Variasi -> 10. Ukuran -> 11. Warna -> 12. Bahan -> 13. Berat -> 14. Dimensi -> 15. SKU -> 16. Barcode -> 17. Harga modal -> 18. Harga jual -> 19. Diskon -> 20. Stok -> 21. Pilih gudang -> 22. Batas pembelian -> 23. Opsi pengiriman -> 24. Estimasi persiapan -> 25. Garansi -> 26. Kebijakan pengembalian -> 27. Preview tampilan produk -> 28. Simpan Draft -> 29. Ajukan pemeriksaan -> 30. Terbitkan produk.
+Fitur tambahan: Auto-save, Duplikasi produk, Edit massal, Hapus dengan konfirmasi, Arsip produk, Penjadwalan publikasi, Import CSV/XLSX, Export laporan, Deteksi produk duplikat, Validasi foto & harga, Peringatan stok rendah, Riwayat perubahan produk.
+Kategori universal (44+ sektor): Fashion, Elektronik, Komputer, Ponsel, Peralatan rumah, Furnitur, Dapur, Kertas & alat tulis, Buku, Pendidikan, Otomotif (Motor/Mobil/Aksesori), Olahraga, Kesehatan, Kecantikan, Makanan, Minuman, Pertanian, Perkebunan, Peternakan, Perikanan, Industri, Mesin, Peralatan konstruksi, Perkakas, Perlengkapan kantor, Mainan, Bayi & anak, Hewan peliharaan, Kerajinan, Seni, Musik, Gaming, Fotografi, Perjalanan, Perlengkapan outdoor, Produk digital, Jasa, UMKM, Grosir, Produk lokal, Produk internasional, serta usulan kategori baru & moderasi.
+
+4. BUKA TOKO DAN HALAMAN ETALASE
+Nama & username toko, Logo, Sampul toko, Deskripsi, Alamat toko, Jam operasional, Kontak resmi, Kategori toko, Produk unggulan, Produk terbaru, Produk terlaris, Koleksi produk, Banner promosi, Voucher toko, Rating asli, Ulasan pelanggan, Informasi pengiriman, Kebijakan toko, Tombol Ikuti, Chat, Bagikan, Lihat Semua Produk, serta Editor Tampilan Toko dengan template siap pakai & preview.
+
+========================================================================
+BAGIAN 2 — OPERASIONAL TOKO, PENGEMASAN, KEUANGAN & LIVE 3D TRACKING
+========================================================================
+
+5. SISTEM PESANAN LENGKAP (26 STATUS)
+1. Menunggu Pembayaran | 2. Pembayaran Dikonfirmasi | 3. Pesanan Baru | 4. Menunggu Konfirmasi Penjual | 5. Sedang Diproses | 6. Menunggu Pengemasan | 7. Sedang Dikemas | 8. Siap Dikirim | 9. Menunggu Penjemputan Kurir | 10. Kurir Ditugaskan | 11. Paket Dijemput | 12. Dalam Perjalanan | 13. Tiba di Hub | 14. Sedang Disortir | 15. Dikirim ke Hub Berikutnya | 16. Tiba di Kota Tujuan | 17. Dalam Pengantaran | 18. Sampai di Alamat Tujuan | 19. Diterima Pembeli | 20. Selesai | 21. Menunggu Konfirmasi Otomatis | 22. Dibatalkan | 23. Gagal Dikirim | 24. Pengiriman Ulang | 25. Pengembalian Barang/Dana | 26. Sengketa.
+Detail pesanan: Nomor pesanan unik, Pembeli, Detail produk, Variasi & jumlah, Alamat, Metode pembayaran, Rincian biaya, Voucher, Ongkir, Total, Catatan pembeli & penjual, Riwayat status, Bukti pembayaran, Bukti pengemasan, Resi, Kurir, Cetak Invoice, Cetak Label, Hubungi Pembeli, Ajukan Bantuan, Filter lengkap, dan Pemrosesan massal dengan konfirmasi.
+
+6. PERALATAN TOKO DAN SISTEM PENGEMASAN (16 LANGKAH)
+Pengelolaan perlengkapan operasional: Kertas & alat tulis, Printer biasa & thermal, Label barcode, Kertas resi, Kertas invoice, Lakban, Bubble wrap, Kardus, Amplop, Plastik kemasan, Timbangan digital, Penggaris & alat ukur, Rak gudang, Kontainer, Segel paket, Scanner barcode, Peralatan keselamatan & gudang, beserta katalog pengadaan, stok kemasan, dan biaya operasional.
+Alur pengemasan 16 langkah: 1. Terima pesanan -> 2. Ambil barang -> 3. Scan SKU -> 4. Periksa kondisi -> 5. Foto barang sebelum dikemas -> 6. Pilih kemasan -> 7. Timbang paket -> 8. Ukur dimensi -> 9. Hitung berat volumetrik -> 10. Cetak invoice -> 11. Cetak label -> 12. Tempel label -> 13. Foto paket akhir -> 14. Tandai siap dikirim -> 15. Serahkan ke kurir -> 16. Simpan bukti serah terima.
+
+7. PEMBAYARAN DAN KEUANGAN
+Saldo tersedia, Saldo tertahan, Dana dalam proses, Penjualan kotor, Biaya layanan, Biaya pengiriman, Biaya promosi, Pajak, Refund, Pendapatan bersih, Riwayat transaksi, Mutasi saldo, Rekening bank, Pengajuan penarikan, Status penarikan, Invoice, Laporan laba rugi, Laporan arus kas, Rekonsiliasi pembayaran, Unduh PDF/CSV/XLSX.
+Metode pembayaran siap integrasi: Transfer bank, Virtual Account, QRIS, Dompet digital, Kartu pembayaran, COD. Dilarang menyimpan nomor kartu lengkap, CVV, PIN, atau kredensial rahasia. Status pembayaran wajib mengikuti konfirmasi resmi penyedia pembayaran.
+
+8. PENGATURAN AKUN LENGKAP (10 KELOMPOK + PENGATURAN LANJUTAN)
+- Akun Saya (Profil penjual, nama, username, foto, email, telepon, tanggal lahir, verifikasi, ubah sandi, sesi login).
+- Keamanan & Akun (Sandi, OTP, 2FA, perangkat tepercaya, riwayat login, aktivitas mencurigakan, keluar semua perangkat, pemulihan & penutupan akun).
+- Alamat Saya (Alamat toko, gudang, pengambilan, pengembalian, kantor, tambah/edit/hapus, alamat utama, peta lokasi).
+- Kartu / Rekening Bank (Tambah rekening, bank, pemilik, nomor rekening, verifikasi, rekening utama, riwayat, hapus dengan konfirmasi).
+- Pengaturan Chat (Pesan otomatis, jam layanan, salam pembuka, pesan tutup, template, balasan cepat, staf chat, status online, privasi chat).
+- Pengaturan Pesanan (Konfirmasi otomatis, batas waktu proses, stok, pembatalan, grosir, pesanan khusus, invoice, pengembalian).
+- Pengaturan Notifikasi (Pesanan baru, pembayaran, pengiriman, chat, ulasan, promosi, saldo, keamanan, email, push, suara, jam tenang).
+- Pengaturan Privasi (Visibilitas profil, info toko, penggunaan data, pemasaran, cookie, unduh data, penghapusan data).
+- Pengguna Diblokir (Daftar pengguna, alasan, tanggal, buka blokir, riwayat).
+- Bahasa / Language (Bahasa Indonesia, English, bahasa tambahan, wilayah, format tanggal, zona waktu, mata uang) + Pengaturan pengiriman, pembayaran, pajak, karyawan, tampilan toko, integrasi & API.
+
+9. PROMOSI, VOUCHER, CHAT, CRM & ULASAN
+- Promosi: Voucher toko/produk, diskon % & nominal, gratis ongkir, min. pembelian, maks. diskon, kuota, periode, Flash Sale, bundling, Beli X Gratis Y, promo pelanggan baru/setia, referral, affiliate, iklan produk, kampanye musiman, analitik kampanye.
+- Chat & Layanan Pelanggan: Inbox pelanggan, chat personal & per pesanan, foto/video/suara, cari & filter chat, label pelanggan, prioritas, pengalihan ke staf, template & FAQ, penilaian layanan.
+- CRM & Ulasan: Profil pelanggan, riwayat belanja, segmentasi, loyalitas, rating 1–5 bintang, komentar, foto/video ulasan asli, balasan penjual, moderasi & deteksi spam (tanpa ulasan palsu).
+
+10. GENMART LIVE 3D SATELLITE DELIVERY TRACKING
+Bangun pengalaman pelacakan pengiriman kelas dunia:
+- Mode peta jalan, Mode satelit, Mode 3D, Bangunan 3D, jalan & persimpangan, titik toko penjual, gudang, hub sortir, lokasi kurir, alamat pembeli, rute perjalanan, estimasi waktu tiba, jarak tersisa.
+- Jenis kendaraan kurir realistis sesuai armada: Motor, Mobil, Van, Pickup, Truk kecil, Truk besar, Kendaraan kargo, Sepeda.
+- Animasi peta: Kendaraan bergerak mengikuti koordinat GPS & heading arah jalan, zoom in/out, rotasi sudut pandang 3D, kamera mengikuti kendaraan, interval pembaruan lokasi.
+- Timeline perjalanan 15 tahap: 1. Pesanan dibuat -> 2. Penjual memproses -> 3. Paket dikemas -> 4. Kurir ditugaskan -> 5. Kurir menuju toko -> 6. Paket dijemput -> 7. Tiba di hub -> 8. Disortir -> 9. Dikirim ke hub berikutnya -> 10. Tiba di kota tujuan -> 11. Kurir pengantaran ditugaskan -> 12. Menuju pembeli -> 13. Tiba di alamat -> 14. Bukti penerimaan -> 15. Pesanan selesai.
+- Detail pengiriman: Nomor resi, nama ekspedisi, jenis layanan, nama kurir, jenis kendaraan, nomor pesanan, status terkini, lokasi terakhir, waktu pembaruan, riwayat perjalanan, estimasi tiba, tombol bantuan, dan foto bukti penerimaan.
+- Kejujuran & Privasi: Gunakan penyedia peta berizin (Google Maps Platform atau setara). Jika GPS kurir belum terhubung, jangan menggerakkan kendaraan palsu; tampilkan posisi terakhir & status resmi ekspedisi secara transparan. Batasi akses lokasi hanya untuk pihak berhak selama pengiriman.
+
+========================================================================
+BAGIAN 3 — PENGALAMAN PEMBELI, ADMIN CONTROL CENTER, AI, DATABASE & QA
+========================================================================
+
+11. PERJALANAN BELANJA PEMBELI & CHECKOUT TRANSPARAN (23 LANGKAH)
+1. Buka GENMART -> 2. Jelajahi kategori -> 3. Cari produk -> 4. Buka detail produk -> 5. Pilih variasi -> 6. Pilih jumlah -> 7. Tambah ke keranjang -> 8. Pilih alamat -> 9. Pilih pengiriman -> 10. Gunakan voucher -> 11. Rincian biaya -> 12. Pilih pembayaran -> 13. Tekan Buat Pesanan -> 14. Nomor pesanan -> 15. Status pembayaran -> 16. Diproses penjual -> 17. Pengemasan -> 18. Resi -> 19. Lacak kendaraan di peta -> 20. Terima paket -> 21. Konfirmasi penerimaan -> 22. Beri ulasan -> 23. Hubungi penjual.
+Halaman Checkout: Alamat penerima, daftar barang, variasi & kuantitas, voucher toko & platform, pengiriman, catatan pembeli, proteksi tambahan, metode pembayaran, subtotal, diskon, biaya layanan, ongkos kirim, total akhir, dan tombol Buat Pesanan.
+PENTING: Jangan menyamakan pembuatan pesanan dengan pembayaran berhasil. Jika belum dibayar, tampilkan instruksi pembayaran; jika COD, tampilkan konfirmasi COD; jika pembayaran terkonfirmasi resmi, baru tampilkan status pembayaran berhasil.
+
+12. PUSAT ADMIN GENMART (ADMIN CONTROL CENTER & 11 PERAN RBAC)
+Menu Admin: Statistik marketplace, Manajemen penjual, Verifikasi toko, Produk, Kategori, Moderasi, Pesanan, Pembayaran, Pengembalian, Komplain, Pengiriman, Ekspedisi, Promosi, Voucher, Pengguna, Komisi, Audit keuangan, Audit keamanan, Hak akses, Tiket bantuan, Laporan penyalahgunaan, Audit log, Integrasi API, Pengaturan global.
+11 Role RBAC: Super Admin, Admin Marketplace, Admin Penjual, Admin Produk, Admin Pesanan, Admin Keuangan, Admin Pengiriman, Admin Customer Service, Moderator, Auditor, Petugas Dukungan. Setiap tindakan penting wajib tercatat di audit log.
+
+13. AI GENMART SELLER ASSISTANT
+Fitur AI penjual: Membuat judul & deskripsi produk, menyarankan kategori, membuat katalog, menganalisis performa produk, meringkas penjualan, menyarankan stok, menganalisis tren, membantu membalas chat, menerjemahkan pesan, membuat kalender promosi, menghitung margin keuntungan, membuat laporan, mendeteksi data produk tidak lengkap, dan memberi peringatan stok rendah.
+AI wajib menjelaskan dasar rekomendasinya berdasarkan data aktual dan dilarang menjanjikan keuntungan pasti atau melakukan refund/janji pengiriman tanpa otorisasi penjual.
+
+14. STRUKTUR DATABASE & BACKEND TERHUBUNG (32+ ENTITAS)
+Periksa struktur database yang sudah ada agar tidak duplikat, dan lengkapi entitas berikut:
+- users, seller_profiles, stores, store_settings, store_verifications
+- products, product_categories, product_variations, product_media, inventory_stocks, warehouses
+- store_supplies, packaging_logs
+- carts, cart_items, orders, order_items, order_status_logs, returns_refunds, disputes
+- shipments, couriers, fleet_vehicles, delivery_tracking_logs, delivery_proofs
+- vouchers, promotions, affiliate_links
+- wallets, seller_balances, payout_requests, payment_transactions, invoices
+- seller_chats, chat_messages, product_reviews, customer_profiles
+- capability_registry (5.000 modul), notifications, support_tickets, audit_logs.
+
+15. PENGUJIAN FINAL MENYELURUH (END-TO-END QA)
+Uji seluruh fungsi secara nyata sebelum menyatakan selesai:
+1. Dashboard Pusat Penjual menampilkan data riil (atau Rp0 jika toko baru).
+2. Registry 5.000 kapabilitas (100 domain × 50 fitur) dapat dicari, difilter, dan dibuka detailnya.
+3. Tambah produk baru dari langkah 1 hingga terbit ke etalase toko.
+4. Pembeli mencari produk, memilih variasi, memakai voucher, dan membuat pesanan di Checkout.
+5. Penjual memproses pesanan, menjalankan 16 langkah pengemasan, dan mencetak label/invoice.
+6. Pelacakan GENMART Live 3D Delivery Tracking menampilkan rute, armada, dan timeline 15 tahap secara transparan.
+7. Pembeli mengonfirmasi pesanan tiba, memberi ulasan asli, dan saldo penjual diperbarui sesuai aturan.
+8. Seluruh 10 menu Pengaturan Akun, AI Seller Assistant, dan Admin Control Center RBAC berfungsi tanpa error di Android, iPhone, Tablet, dan Desktop.
+
+GENVAR MART — PUSAT PERDAGANGAN DIGITAL & EKOSISTEM PENJUAL KELAS DUNIA.

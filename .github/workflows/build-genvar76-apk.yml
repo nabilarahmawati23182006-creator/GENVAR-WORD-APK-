@@ -1,0 +1,94 @@
+name: Build GENVAR76.apk
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Java 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install web dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build web app & verify PWA/Android files
+        run: npm run android:prepare
+
+      - name: Install Capacitor Android (compatible with Java 17)
+        run: npm install --no-save --legacy-peer-deps @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+
+      - name: Initialize Android project, icons & sync web assets
+        run: |
+          if [ ! -d "android" ]; then
+            npx cap add android
+          fi
+          cp android-template/AndroidManifest.xml android/app/src/main/AndroidManifest.xml
+          sed -i 's/versionCode [0-9]\+/versionCode 1/' android/app/build.gradle
+          sed -i 's/versionName "[^"]*"/versionName "1.0.0"/' android/app/build.gradle
+          for d in android/app/src/main/res/mipmap-*; do
+            if [ -d "$d" ]; then
+              cp public/pwa-192x192.png "$d/ic_launcher.png" 2>/dev/null || true
+              cp public/pwa-192x192.png "$d/ic_launcher_round.png" 2>/dev/null || true
+              cp public/pwa-maskable-512x512.png "$d/ic_launcher_foreground.png" 2>/dev/null || true
+            fi
+          done
+          rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+          npx cap sync android
+
+      - name: Build GENVAR76.apk & GENVAR76.aab
+        run: |
+          chmod +x android/gradlew
+          mkdir -p dist-apk
+          cd android
+          if [ -n "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" ] && [ -n "${{ secrets.ANDROID_KEYSTORE_PASSWORD }}" ] && [ -n "${{ secrets.ANDROID_KEY_ALIAS }}" ] && [ -n "${{ secrets.ANDROID_KEY_PASSWORD }}" ]; then
+            echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 -d > /tmp/release.jks
+            ./gradlew assembleRelease bundleRelease --no-daemon -x lintVitalRelease -x lintVitalAnalyzeRelease \
+              -Pandroid.injected.signing.store.file=/tmp/release.jks \
+              -Pandroid.injected.signing.store.password="${{ secrets.ANDROID_KEYSTORE_PASSWORD }}" \
+              -Pandroid.injected.signing.key.alias="${{ secrets.ANDROID_KEY_ALIAS }}" \
+              -Pandroid.injected.signing.key.password="${{ secrets.ANDROID_KEY_PASSWORD }}"
+            cp app/build/outputs/apk/release/app-release.apk ../dist-apk/GENVAR76.apk
+            cp app/build/outputs/bundle/release/app-release.aab ../dist-apk/GENVAR76.aab
+            rm -f /tmp/release.jks
+          else
+            ./gradlew assembleDebug --no-daemon
+            cp app/build/outputs/apk/debug/app-debug.apk ../dist-apk/GENVAR76.apk
+          fi
+          cd ..
+          ls -lh dist-apk/
+
+      - name: Upload GENVAR76.apk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GENVAR76-apk
+          path: dist-apk/GENVAR76.apk
+          retention-days: 30
+
+      - name: Upload GENVAR76.aab artifact (Google Play)
+        uses: actions/upload-artifact@v4
+        with:
+          name: GENVAR76-aab
+          path: dist-apk/GENVAR76.aab
+          if-no-files-found: ignore
+          retention-days: 30
+

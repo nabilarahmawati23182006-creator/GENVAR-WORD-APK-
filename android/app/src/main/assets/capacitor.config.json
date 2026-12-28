@@ -1,0 +1,28 @@
+{
+	"appId": "com.aistudio.genvarworld.vqyphb",
+	"appName": "GENVAR WORD",
+	"webDir": "dist",
+	"backgroundColor": "#059669",
+	"server": {
+		"androidScheme": "https",
+		"cleartext": false
+	},
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false,
+		"backgroundColor": "#059669"
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 1500,
+			"backgroundColor": "#059669",
+			"showSpinner": false,
+			"androidScaleType": "CENTER_CROP"
+		},
+		"StatusBar": {
+			"style": "LIGHT",
+			"backgroundColor": "#059669"
+		}
+	}
+}
