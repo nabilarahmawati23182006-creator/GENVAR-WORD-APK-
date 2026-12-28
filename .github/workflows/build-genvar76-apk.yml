@@ -26,7 +26,29 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          accept-android-sdk-licenses: true
+          packages: ''
+
+      - name: Accept Android SDK Licenses & Install Stable SDK 34
+        shell: bash
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          echo "Using Android SDK: $SDK_ROOT"
+          if [ -z "$SDK_ROOT" ] || [ ! -d "$SDK_ROOT" ]; then
+            echo "ERROR: ANDROID_HOME / ANDROID_SDK_ROOT tidak ditemukan."
+            exit 1
+          fi
+          mkdir -p "$SDK_ROOT/licenses"
+          set +o pipefail
+          yes | sdkmanager --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
+          set -o pipefail
+          sdkmanager --sdk_root="$SDK_ROOT" --channel=0 --install \
+            "platform-tools" \
+            "platforms;android-34" \
+            "build-tools;34.0.0"
+          ls -la "$SDK_ROOT/licenses"
 
       - name: Install web dependencies
         run: npm install --no-audit --no-fund
