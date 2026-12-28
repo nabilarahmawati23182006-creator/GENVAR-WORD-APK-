@@ -51,7 +51,7 @@ jobs:
           ls -la "$SDK_ROOT/licenses"
 
       - name: Install web dependencies
-        run: npm install --no-audit --no-fund
+        run: npm install --legacy-peer-deps --no-audit --no-fund
 
       - name: Build web app & verify PWA/Android files
         run: npm run android:prepare
